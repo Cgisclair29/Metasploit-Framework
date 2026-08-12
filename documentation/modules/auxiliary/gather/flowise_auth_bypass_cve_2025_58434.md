@@ -14,7 +14,9 @@ This module was successfully tested on:
 
 
 ### Installation
-1. Pull & run a Flowise docker container (v3.0.4) in your VM.
+
+1. Do: `docker network create flowise-net`
+2. Pull & run a Flowise docker container (v3.0.4) in your VM.
 ```
 docker run -d \
 --name flowise \
@@ -28,7 +30,7 @@ docker run -d \
 -v flowise-data:/root/.flowise \
 flowiseai/flowise:3.0.4
 ```
-2. Pull and run Mailwise docker container in your VM.
+3. Pull and run Mailwise docker container in your VM.
 ```
 docker run -d \
 --name mailhog \
